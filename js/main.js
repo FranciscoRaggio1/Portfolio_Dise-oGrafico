@@ -2,8 +2,6 @@
    PORTFOLIO — MAIN JS
    ========================================= */
 
-const BASE_PATH = window.location.hostname === 'localhost' ? '' : '';
-
 // ─── ESTADO ───────────────────────────────
 let data = null;
 let activeFilter = 'todos';
@@ -19,11 +17,15 @@ document.addEventListener('DOMContentLoaded', async () => {
 
 async function loadContent() {
   try {
-    const r = await fetch(`${BASE_PATH}/content.json?t=${Date.now()}`);
+    // Ruta relativa: funciona tanto en localhost como en GitHub Pages /repo/
+    const r = await fetch(`./content.json?t=${Date.now()}`);
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
     data = await r.json();
     renderAll();
   } catch (e) {
-    console.warn('No se pudo cargar content.json', e);
+    console.warn('No se pudo cargar content.json:', e);
+    document.getElementById('projects-container').innerHTML =
+      '<p style="color:#B84040;font-family:monospace;font-size:0.8rem">Error cargando content.json — revisá la consola</p>';
   }
 }
 
