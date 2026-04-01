@@ -1,13 +1,13 @@
 {
   "site": {
     "title": "Portfolio",
-    "description": "Diseñador gráfico | Visual & Brand Identity",
+    "description": "DiseÃ±ador grÃ¡fico | Visual & Brand Identity",
     "formspree_id": "TU_ID_FORMSPREE"
   },
   "designer": {
     "name": "Nombre Apellido",
-    "tagline": "Diseño que comunica,\nidentidades que perduran.",
-    "bio": "Soy diseñador gráfico especializado en identidad de marca y comunicación visual. Con más de X años de experiencia, trabajo con estudios y clientes directos construyendo marcas con criterio y coherencia. Mi proceso parte siempre del concepto: antes de diseñar, entiendo.",
+    "tagline": "DiseÃ±o que comunica,\nidentidades que perduran.",
+    "bio": "Soy diseÃ±ador grÃ¡fico especializado en identidad de marca y comunicaciÃ³n visual. Con mÃ¡s de X aÃ±os de experiencia, trabajo con estudios y clientes directos construyendo marcas con criterio y coherencia. Mi proceso parte siempre del concepto: antes de diseÃ±ar, entiendo.",
     "photo": "",
     "email": "hola@ejemplo.com",
     "location": "Argentina",
@@ -19,6 +19,16 @@
   },
   "projects": [
     {
+      "id": "prueba-1775062943333",
+      "title": "Prueba",
+      "category": "Branding",
+      "description": "es una prueba",
+      "year": "2026",
+      "image": "https://raw.githubusercontent.com/FranciscoRaggio1/Portfolio_Dise-oGrafico/main/images/1775062905403-Sin_t_tulo-1.png",
+      "featured": false,
+      "tags": []
+    },
+    {
       "id": "proyecto-demo-1",
       "title": "Proyecto Ejemplo",
       "category": "Branding",
@@ -26,26 +36,33 @@
       "year": "2024",
       "image": "https://images.unsplash.com/photo-1634942537034-2531766767d1?w=800&q=80",
       "featured": true,
-      "tags": ["branding", "identidad", "logo"]
+      "tags": [
+        "branding",
+        "identidad",
+        "logo"
+      ]
     },
     {
       "id": "proyecto-demo-2",
       "title": "Otro Proyecto",
       "category": "Editorial",
-      "description": "Diseño editorial para publicación anual. Maquetación, tipografía, sistema visual.",
+      "description": "DiseÃ±o editorial para publicaciÃ³n anual. MaquetaciÃ³n, tipografÃ­a, sistema visual.",
       "year": "2024",
       "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
       "featured": true,
-      "tags": ["editorial", "tipografía"]
+      "tags": [
+        "editorial",
+        "tipografÃ­a"
+      ]
     }
   ],
   "blog": [
     {
       "id": "post-demo-1",
-      "title": "Por qué el proceso importa más que el resultado",
+      "title": "Por quÃ© el proceso importa mÃ¡s que el resultado",
       "date": "2024-03-15",
-      "excerpt": "Un buen diseño no nace del azar. Reflexión sobre la importancia del método en el trabajo creativo.",
-      "content": "Aquí va el contenido completo del post. Puede tener varios párrafos y explicar en detalle las ideas del diseñador.",
+      "excerpt": "Un buen diseÃ±o no nace del azar. ReflexiÃ³n sobre la importancia del mÃ©todo en el trabajo creativo.",
+      "content": "AquÃ­ va el contenido completo del post. Puede tener varios pÃ¡rrafos y explicar en detalle las ideas del diseÃ±ador.",
       "image": ""
     }
   ]
