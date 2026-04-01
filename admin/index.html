@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin — Portfolio</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<!-- SAVING OVERLAY -->
+<div class="saving-overlay" id="saving-overlay">
+  <div class="spinner"></div>
+  <div class="saving-text">Guardando...</div>
+</div>
+
+<!-- TOAST -->
+<div class="toast-container" id="toast-container"></div>
+
+<!-- ═══════════════════════════════════════
+     LOGIN
+═══════════════════════════════════════ -->
+<div id="login-screen">
+  <div class="login-card">
+    <div class="login-logo">Portfolio Admin</div>
+    <h1 class="login-title">Iniciar sesión</h1>
+    <p class="login-sub">
+      Necesitás un
+      <a href="https://github.com/settings/tokens/new?scopes=repo&description=Portfolio+Admin" target="_blank" rel="noopener">
+        Personal Access Token de GitHub
+      </a>
+      con permisos de <code>repo</code>.
+    </p>
+
+    <form id="login-form">
+      <div class="field">
+        <label>GitHub Token</label>
+        <input type="password" id="f-token" placeholder="ghp_xxxxxxxxxxxx" required autocomplete="off">
+      </div>
+      <div class="field">
+        <label>Usuario de GitHub</label>
+        <input type="text" id="f-owner" placeholder="tu-usuario" required autocomplete="username">
+      </div>
+      <div class="field">
+        <label>Nombre del repositorio</label>
+        <input type="text" id="f-repo" placeholder="portfolio" required>
+      </div>
+      <div class="field">
+        <label>Rama (por defecto: main)</label>
+        <input type="text" id="f-branch" placeholder="main">
+      </div>
+      <button type="submit" class="btn btn-primary btn-full" style="margin-top:0.5rem">
+        Conectar →
+      </button>
+    </form>
+
+    <p style="color:var(--muted);font-size:0.75rem;margin-top:1.25rem;line-height:1.6">
+      🔒 Tu token se guarda <em>solo en este navegador</em> (localStorage). Nunca se envía a servidores externos.
+    </p>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     APP
+═══════════════════════════════════════ -->
+<div id="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-brand">Portfolio Admin</div>
+      <div class="sidebar-sub">Panel de contenido</div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">General</div>
+      <div class="nav-item active" data-page="dashboard">
+        <span class="nav-icon">◉</span> Dashboard
+      </div>
+      <div class="nav-section-label" style="margin-top:0.5rem">Contenido</div>
+      <div class="nav-item" data-page="projects">
+        <span class="nav-icon">◈</span> Proyectos
+      </div>
+      <div class="nav-item" data-page="blog">
+        <span class="nav-icon">◇</span> Blog
+      </div>
+      <div class="nav-item" data-page="about">
+        <span class="nav-icon">○</span> Sobre mí
+      </div>
+      <div class="nav-section-label" style="margin-top:0.5rem">Sistema</div>
+      <div class="nav-item" data-page="settings">
+        <span class="nav-icon">⊙</span> Configuración
+      </div>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="sidebar-repo" id="sidebar-repo">—</div>
+      <a class="btn btn-outline btn-sm" id="view-site-btn" href="#" target="_blank" rel="noopener">
+        Ver sitio ↗
+      </a>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <div class="main-area">
+    <header class="topbar">
+      <span class="topbar-title" id="topbar-title">Dashboard</span>
+      <div class="topbar-actions">
+        <button class="btn btn-outline btn-sm" onclick="refreshContent()">↺ Recargar</button>
+      </div>
+    </header>
+    <main class="page-content" id="page-content">
+      <!-- content rendered by JS -->
+    </main>
+  </div>
+
+</div>
+
+<script src="admin.js"></script>
+<script>
+  // Extra helpers that need DOM context
+  async function refreshContent() {
+    showSaving('Recargando desde GitHub...');
+    const ok = await fetchContent();
+    hideSaving();
+    if (ok) { showToast('Contenido actualizado ✓', 'success'); navigate(currentPage); }
+    else showToast('Error al recargar.', 'error');
+  }
+
+  // Update "Ver sitio" link after config loads
+  const _origStart = startApp;
+  // patch after load
+  document.addEventListener('DOMContentLoaded', () => {
+    // Update view-site link when cfg is ready
+    const observer = new MutationObserver(() => {
+      if (cfg) {
+        const link = document.getElementById('view-site-btn');
+        if (link) {
+          link.href = `https://${cfg.owner}.github.io/${cfg.repo}`;
+          observer.disconnect();
+        }
+      }
+    });
+    observer.observe(document.getElementById('app'), { attributes: true, attributeFilter: ['class'] });
+  });
+</script>
+</body>
+</html>

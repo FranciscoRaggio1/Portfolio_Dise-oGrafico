@@ -1,0 +1,52 @@
+{
+  "site": {
+    "title": "Portfolio",
+    "description": "Diseñador gráfico | Visual & Brand Identity",
+    "formspree_id": "TU_ID_FORMSPREE"
+  },
+  "designer": {
+    "name": "Nombre Apellido",
+    "tagline": "Diseño que comunica,\nidentidades que perduran.",
+    "bio": "Soy diseñador gráfico especializado en identidad de marca y comunicación visual. Con más de X años de experiencia, trabajo con estudios y clientes directos construyendo marcas con criterio y coherencia. Mi proceso parte siempre del concepto: antes de diseñar, entiendo.",
+    "photo": "",
+    "email": "hola@ejemplo.com",
+    "location": "Argentina",
+    "social": {
+      "instagram": "",
+      "behance": "",
+      "linkedin": ""
+    }
+  },
+  "projects": [
+    {
+      "id": "proyecto-demo-1",
+      "title": "Proyecto Ejemplo",
+      "category": "Branding",
+      "description": "Identidad visual completa para una marca emergente. Concepto, naming, aplicaciones.",
+      "year": "2024",
+      "image": "https://images.unsplash.com/photo-1634942537034-2531766767d1?w=800&q=80",
+      "featured": true,
+      "tags": ["branding", "identidad", "logo"]
+    },
+    {
+      "id": "proyecto-demo-2",
+      "title": "Otro Proyecto",
+      "category": "Editorial",
+      "description": "Diseño editorial para publicación anual. Maquetación, tipografía, sistema visual.",
+      "year": "2024",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
+      "featured": true,
+      "tags": ["editorial", "tipografía"]
+    }
+  ],
+  "blog": [
+    {
+      "id": "post-demo-1",
+      "title": "Por qué el proceso importa más que el resultado",
+      "date": "2024-03-15",
+      "excerpt": "Un buen diseño no nace del azar. Reflexión sobre la importancia del método en el trabajo creativo.",
+      "content": "Aquí va el contenido completo del post. Puede tener varios párrafos y explicar en detalle las ideas del diseñador.",
+      "image": ""
+    }
+  ]
+}
