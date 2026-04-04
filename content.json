@@ -1,15 +1,15 @@
 {
   "site": {
     "title": "Portfolio",
-    "description": "DiseÃÂ±ador grÃÂ¡fico | Visual & Brand Identity",
+    "description": "DiseÃÂÃÂ±ador grÃÂÃÂ¡fico | Visual & Brand Identity",
     "formspree_id": "TU_ID_FORMSPREE"
   },
   "designer": {
     "name": "Francisco Raggio",
-    "tagline": "DiseÃÂ±o que comunica,\nidentidades que perduran.",
-    "bio": "Soy diseÃÂ±ador grÃÂ¡fico especializado en identidad de marca y comunicaciÃÂ³n visual. Con mÃÂ¡s de X aÃÂ±os de experiencia, trabajo con estudios y clientes directos construyendo marcas con criterio y coherencia. Mi proceso parte siempre del concepto: antes de diseÃÂ±ar, entiendo.",
+    "tagline": "DiseÃÂÃÂ±o que comunica,\nidentidades que perduran.",
+    "bio": "Soy diseÃÂÃÂ±ador grÃÂÃÂ¡fico especializado en identidad de marca y comunicaciÃÂÃÂ³n visual. Con mÃÂÃÂ¡s de X aÃÂÃÂ±os de experiencia, trabajo con estudios y clientes directos construyendo marcas con criterio y coherencia. Mi proceso parte siempre del concepto: antes de diseÃÂÃÂ±ar, entiendo.",
     "photo": "",
-    "email": "hola@ejemplo.com",
+    "email": "fjraggio1@gmail.com",
     "location": "Argentina",
     "social": {
       "instagram": "",
@@ -46,23 +46,23 @@
       "id": "proyecto-demo-2",
       "title": "Otro Proyecto",
       "category": "Editorial",
-      "description": "DiseÃÂ±o editorial para publicaciÃÂ³n anual. MaquetaciÃÂ³n, tipografÃÂ­a, sistema visual.",
+      "description": "DiseÃÂÃÂ±o editorial para publicaciÃÂÃÂ³n anual. MaquetaciÃÂÃÂ³n, tipografÃÂÃÂ­a, sistema visual.",
       "year": "2024",
       "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
       "featured": true,
       "tags": [
         "editorial",
-        "tipografÃÂ­a"
+        "tipografÃÂÃÂ­a"
       ]
     }
   ],
   "blog": [
     {
       "id": "post-demo-1",
-      "title": "Por quÃÂ© el proceso importa mÃÂ¡s que el resultado",
+      "title": "Por quÃÂÃÂ© el proceso importa mÃÂÃÂ¡s que el resultado",
       "date": "2024-03-15",
-      "excerpt": "Un buen diseÃÂ±o no nace del azar. ReflexiÃÂ³n sobre la importancia del mÃÂ©todo en el trabajo creativo.",
-      "content": "AquÃÂ­ va el contenido completo del post. Puede tener varios pÃÂ¡rrafos y explicar en detalle las ideas del diseÃÂ±ador.",
+      "excerpt": "Un buen diseÃÂÃÂ±o no nace del azar. ReflexiÃÂÃÂ³n sobre la importancia del mÃÂÃÂ©todo en el trabajo creativo.",
+      "content": "AquÃÂÃÂ­ va el contenido completo del post. Puede tener varios pÃÂÃÂ¡rrafos y explicar en detalle las ideas del diseÃÂÃÂ±ador.",
       "image": ""
     }
   ]
